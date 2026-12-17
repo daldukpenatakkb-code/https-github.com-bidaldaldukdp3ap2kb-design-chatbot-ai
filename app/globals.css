@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #fdf8fa;
+  --bg-surface: #ffffff;
+  --pastel-pink: #fce7f3;
+  --pastel-pink-strong: #f9cfe3;
+  --pastel-blue: #e0f2fe;
+  --pastel-blue-strong: #bae6fd;
+  --ink-primary: #1e293b;
+  --ink-muted: #475569;
+  --border-soft: #e2e8f0;
+}
+
+body {
+  background: linear-gradient(135deg, #fdf2f8 0%, #f8fafc 48%, #eff6ff 100%);
+  color: var(--ink-primary);
+  min-height: 100vh;
+}

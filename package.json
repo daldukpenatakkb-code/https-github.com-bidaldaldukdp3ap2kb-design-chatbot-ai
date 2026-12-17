@@ -1,0 +1,43 @@
+{
+  "name": "sahabat-ppa-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sahabat PPA - Smart Assistant & RAG Knowledge Base (Next.js + Google Gemini + Vercel, File-based JSON KB)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "kb:extract": "tsx scripts/extract-documents.ts",
+    "kb:build": "tsx scripts/build-knowledge-base.ts",
+    "kb:validate": "tsx scripts/validate-knowledge-base.ts",
+    "kb:ocr": "tsx scripts/ocr-pdf.ts",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "exceljs": "^4.4.0",
+    "lucide-react": "^0.511.0",
+    "mammoth": "^1.9.0",
+    "next": "^15.3.3",
+    "pdf-parse": "^1.1.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.1",
+    "@tailwindcss/postcss": "^4.1.8",
+    "@types/node": "^22.15.0",
+    "@types/pdf-parse": "^1.1.5",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "eslint": "^9.27.0",
+    "eslint-config-next": "^15.3.3",
+    "tailwindcss": "^4.1.8",
+    "tesseract.js": "^6.0.1",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}

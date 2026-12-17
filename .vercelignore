@@ -1,0 +1,7 @@
+# Exclude raw internal knowledge-base source files and offline OCR assets from public deployments
+knowledge-base/internal/
+scripts/
+tests/
+*.log
+.env
+.env.*
